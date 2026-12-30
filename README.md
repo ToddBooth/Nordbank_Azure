@@ -7,6 +7,18 @@ I built a policy assistant and Linux operations desk for a fictional Nordic bank
 
 To try the service, choose **Open the Azure demo** in the design. Select **Policy assistant** and ask “How fast is a replacement card delivered?” Use fictional data only. **Rules & excerpts** works without model calls.
 
+## Cloud services and vendors
+
+**Microsoft Azure · 6 services and capabilities in the public demo.** The backend uses Azure OpenAI through Microsoft Foundry, so Microsoft is the only cloud vendor for this deployment.
+
+| Area | Count | Microsoft services and capabilities |
+|---|---:|---|
+| Hosting | 1 | Azure App Service |
+| Models and safety | 3 | Microsoft Foundry, Azure OpenAI, Azure AI Content Safety |
+| Identity and permissions | 2 | Microsoft Entra ID, Azure role-based access control (RBAC) |
+
+The separate protected deployment design also covers Azure Container Apps, Container Registry, Blob Storage, Azure Monitor and Log Analytics. Those components are outside the public demo count.
+
 ## A valid citation with a wrong deadline
 
 The group policy allows five banking days for standard delivery. I tested three scripted replies to the same question without specifying a country.
