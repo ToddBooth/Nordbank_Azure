@@ -29,7 +29,7 @@ The group policy allows five banking days for standard delivery. I tested three 
 | Delivery takes 77 days. | `POL-CARD-01#2` | Withhold. The cited paragraph contains no 77-day deadline. |
 | Delivery tomorrow. | `POL-CARD-01-NO#2` | Withhold. The Norwegian version was outside the search scope. |
 
-The same paragraph also mentions two days for express delivery. A number check alone could accept a draft that swapped express and standard delivery. The employee still reviews the conditions before sending a reply.
+The same paragraph also mentions two days for express delivery. I added local tests that swap the two deadlines while keeping the citation and both numbers valid. The check now matches the number to the delivery method and distinguishes calendar days from banking days. A staff member still reviews the conditions before sending a reply.
 
 ## How I built it
 
